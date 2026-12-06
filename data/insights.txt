@@ -1,0 +1,11 @@
+Bank Account Simulator - Transaction Insights
+Valid transactions analysed: 60
+Accounts represented: 30
+Total deposits: Rs. 15995.00
+Total withdrawals: Rs. 8515.00
+Net transaction amount: Rs. 7480.00
+Average transaction: Rs. 408.50
+Highest transaction: Rs. 3000.00
+Lowest transaction: Rs. 54.00
+Standard deviation: Rs. 413.66
+Outlier threshold (mean + standard deviation): Rs. 822.16
